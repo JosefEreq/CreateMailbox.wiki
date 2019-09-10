@@ -1,1 +1,1 @@
-All conditions and settings are specified in the 4 CSV config files, except for service accounts and Office365 tenant domain name.
+All conditions and settings are specified in the 4 CSV config files, except for service accounts and Office365 tenant domain name which are specified in script.
